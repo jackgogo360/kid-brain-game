@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" rx="16" fill="#ecfeff"/>
+  <text x="180" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0e7490">水分子结构 (H₂O)</text>
+  <line x1="180" y1="100" x2="115" y2="155" stroke="#64748b" stroke-width="6"/>
+  <line x1="180" y1="100" x2="245" y2="155" stroke="#64748b" stroke-width="6"/>
+  <circle cx="180" cy="100" r="36" fill="#ef4444"/>
+  <text x="180" y="106" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#fff">O (氧)</text>
+  <circle cx="115" cy="155" r="24" fill="#3b82f6"/>
+  <text x="115" y="161" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">H</text>
+  <circle cx="245" cy="155" r="24" fill="#3b82f6"/>
+  <text x="245" y="161" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">H</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" rx="16" fill="#fefce8"/>
+  <text x="180" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#854d0e">上外附中真题：含小球的矩形共有多少个？</text>
+  <g stroke="#334155" stroke-width="2" fill="#ffffff">
+    <rect x="55" y="50" width="250" height="135"/>
+    <line x1="105" y1="50" x2="105" y2="185"/>
+    <line x1="155" y1="50" x2="155" y2="185"/>
+    <line x1="205" y1="50" x2="205" y2="185"/>
+    <line x1="255" y1="50" x2="255" y2="185"/>
+    <line x1="55" y1="95" x2="305" y2="95"/>
+    <line x1="55" y1="140" x2="305" y2="140"/>
+  </g>
+  <circle cx="180" cy="117.5" r="14" fill="#f97316"/>
+  <text x="180" y="205" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#713f12">答案：2 × 2 × 3 × 3 = 36 个</text>
+</svg>

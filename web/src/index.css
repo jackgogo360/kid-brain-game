@@ -1,0 +1,270 @@
+:root {
+  --bg-canvas: #f6f8fb;
+  --bg-card: #ffffff;
+  --bg-soft: #eef3f8;
+  --text-main: #1e293b;
+  --text-muted: #52637a;
+  --border-subtle: #dbe3ee;
+
+  --brand-blue: #2563eb;
+  --brand-blue-dark: #1d4ed8;
+  --brand-green: #16a34a;
+  --brand-green-dark: #15803d;
+  --brand-amber: #f59e0b;
+  --brand-amber-dark: #d97706;
+  --brand-rose: #e11d48;
+  --brand-rose-dark: #be123c;
+  --brand-teal: #0d9488;
+  --brand-teal-dark: #0f766e;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --shadow-card: 0 6px 20px rgba(15, 23, 42, 0.06);
+  --shadow-modal: 0 24px 60px rgba(15, 23, 42, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Tactile 3D Kid-Friendly Button */
+.btn-tactile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-weight: 800;
+  padding: 12px 20px;
+  font-size: 15px;
+  transition: transform 0.12s ease, filter 0.12s ease, box-shadow 0.12s ease;
+  user-select: none;
+}
+
+.btn-tactile:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+.btn-tactile:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--brand-blue);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--brand-blue-dark);
+}
+.btn-primary:active:not(:disabled) {
+  box-shadow: 0 1px 0 var(--brand-blue-dark);
+}
+
+.btn-success {
+  background: var(--brand-green);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--brand-green-dark);
+}
+.btn-success:active:not(:disabled) {
+  box-shadow: 0 1px 0 var(--brand-green-dark);
+}
+
+.btn-amber {
+  background: var(--brand-amber);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--brand-amber-dark);
+}
+.btn-amber:active:not(:disabled) {
+  box-shadow: 0 1px 0 var(--brand-amber-dark);
+}
+
+.btn-rose {
+  background: var(--brand-rose);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--brand-rose-dark);
+}
+.btn-rose:active:not(:disabled) {
+  box-shadow: 0 1px 0 var(--brand-rose-dark);
+}
+
+.btn-soft {
+  background: #fff;
+  color: var(--text-main);
+  border: 2px solid var(--border-subtle);
+  box-shadow: 0 3px 0 var(--border-subtle);
+}
+.btn-soft:active:not(:disabled) {
+  box-shadow: 0 1px 0 var(--border-subtle);
+}
+
+/* Tactile Paper Card */
+.card-surface {
+  background: var(--bg-card);
+  border: 2px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+/* Badges */
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.badge-easy {
+  background: #dcfce7;
+  color: #166534;
+}
+.badge-medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+.badge-challenge {
+  background: #ffe4e6;
+  color: #9f1239;
+}
+
+/* Layout Containers */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-bar {
+  background: #ffffff;
+  border-bottom: 2px solid var(--border-subtle);
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.main-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  flex: 1;
+}
+
+/* Modal Backdrop */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 60;
+}
+
+.modal-panel {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border-subtle);
+  box-shadow: var(--shadow-modal);
+  max-width: 680px;
+  width: 100%;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 24px;
+  animation: popIn 0.2s ease-out;
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Option Cards */
+.option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-subtle);
+  background: #ffffff;
+  color: var(--text-main);
+  font-size: 15px;
+  font-weight: 700;
+  transition: all 0.14s ease;
+  box-shadow: 0 3px 0 var(--border-subtle);
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--brand-blue);
+  background: #eff6ff;
+}
+
+.option-btn.option-correct {
+  border-color: var(--brand-green);
+  background: #dcfce7;
+  color: #14532d;
+  box-shadow: 0 3px 0 #86efac;
+}
+
+.option-btn.option-wrong {
+  border-color: var(--brand-rose);
+  background: #ffe4e6;
+  color: #881337;
+  box-shadow: 0 3px 0 #fda4af;
+}
+
+/* Canvas wrapper */
+.game-canvas-wrap {
+  background: #0f172a;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 3px solid #cbd5e1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .main-container {
+    padding: 14px 12px 36px;
+  }
+  .modal-panel {
+    padding: 16px;
+  }
+}
