@@ -238,5 +238,725 @@
     "question": "用“二分查找法”在 1 到 100 之间猜一个神秘数字，每次猜完会告诉你“大了”还是“小了”，最多只需要猜几次就一定能猜中？",
     "answer": "7 次",
     "explanation": "因为 2⁶ = 64 < 100 ≤ 2⁷ = 128，每次折半排除一半范围，最多 7 次必中！"
+  },
+  {
+    "id": 31,
+    "school": "上外附中",
+    "category": "数学-数论整除",
+    "question": "一个四位数 2□4□ 能同时被 3 和 5 整除，且千位和十位数字之和等于个位与百位数字之和？不，简化经典真题：四位数 2A4B 能同时被 2、3、5 整除，A 最大可以是几？",
+    "answer": "A = 9",
+    "explanation": "能同时被 2 和 5 整除，个位 B 必须是 0。能被 3 整除，各位数字之和 2 + A + 4 + 0 = 6 + A 必须是 3 的倍数，所以 A 最大为 9。"
+  },
+  {
+    "id": 32,
+    "school": "上实",
+    "category": "数学-质因数分解",
+    "question": "把 2024 分解质因数，它的所有质因数之和是多少？",
+    "answer": "36",
+    "explanation": "2024 = 8 × 253 = 2³ × 11 × 23。不同质因数为 2、11、23，和 = 2 + 11 + 23 = 36。"
+  },
+  {
+    "id": 33,
+    "school": "浦外",
+    "category": "数学-余数问题",
+    "question": "一个数除以 3 余 2，除以 5 余 3，除以 7 余 2，请问满足条件的最小正整数是多少？",
+    "answer": "23",
+    "explanation": "除以3余2且除以7余2，说明这个数减2是21的倍数（2, 23, 44…）。检验 23 ÷ 5 = 4 余 3，符合！"
+  },
+  {
+    "id": 34,
+    "school": "上外附中",
+    "category": "数学-末尾零的个数",
+    "question": "从 1 乘到 50（1 × 2 × 3 × … × 50），乘积的末尾一共有多少个连续的 0？",
+    "answer": "12 个",
+    "explanation": "末尾 0 由 2×5 产生，只需数因数 5 的个数：50÷5 = 10 个，50÷25 = 2 个，共 10 + 2 = 12 个。"
+  },
+  {
+    "id": 35,
+    "school": "上实",
+    "category": "数学-约数个数",
+    "question": "72 一共有多少个正因数（约数）？",
+    "answer": "12 个",
+    "explanation": "72 = 2³ × 3²，约数个数公式 = (3+1) × (2+1) = 4 × 3 = 12 个。"
+  },
+  {
+    "id": 36,
+    "school": "浦外",
+    "category": "数学-奇偶分析",
+    "question": "1 + 2 + 3 + … + 2025 的和是奇数还是偶数？",
+    "answer": "奇数",
+    "explanation": "1 到 2025 中共有 (2025+1)÷2 = 1013 个奇数，奇数个奇数相加结果一定是奇数。"
+  },
+  {
+    "id": 37,
+    "school": "三公通用",
+    "category": "数学-同余周期",
+    "question": "今天是星期四，那么 2¹⁰ 天后是星期几？",
+    "answer": "星期六",
+    "explanation": "2¹⁰ = 1024。1024 ÷ 7 = 146 周余 2 天，星期四往后推 2 天是星期六。"
+  },
+  {
+    "id": 38,
+    "school": "三公通用",
+    "category": "数学-最大公约数",
+    "question": "把一张长 60 厘米、宽 48 厘米的长方形彩纸剪成若干个同样大小的正方形且没有剩余，正方形边长最大是多少厘米？可以剪成多少个？",
+    "answer": "边长最大 12 厘米；共 20 个",
+    "explanation": "gcd(60, 48) = 12。(60÷12) × (48÷12) = 5 × 4 = 20 个。"
+  },
+  {
+    "id": 39,
+    "school": "上外附中",
+    "category": "数学-牛吃草问题",
+    "question": "一片牧草匀速生长，10 头牛 20 天吃完，15 头牛 10 天吃完，请问 25 头牛几天吃完？",
+    "answer": "5 天",
+    "explanation": "设每头牛每天吃1份：20天总草=200，10天总草=150，每天新长=(200-150)÷(20-10)=5份，原有草=200-20×5=100份。25头牛每天净消耗 25-5=20份，100÷20=5天。"
+  },
+  {
+    "id": 40,
+    "school": "上实",
+    "category": "数学-流水行船",
+    "question": "一艘船在静水中速度是每小时 18 千米，水流速度是每小时 2 千米。它从 A 港顺流而下到 B 港用了 3 小时，返回需要几小时？",
+    "answer": "3.75 小时（3小时45分）",
+    "explanation": "顺水速度 = 18+2 = 20 km/h，AB距离 = 20×3 = 60 km；逆水速度 = 18-2 = 16 km/h，返回时间 = 60÷16 = 3.75 小时。"
+  },
+  {
+    "id": 41,
+    "school": "浦外",
+    "category": "数学-火车过桥",
+    "question": "一列长 200 米的火车以每秒 20 米的速度通过一座长 1000 米的大桥，从车头上桥到车尾离桥一共需要多少秒？",
+    "answer": "60 秒",
+    "explanation": "总路程 = 车长 + 桥长 = 200 + 1000 = 1200 米。时间 = 1200 ÷ 20 = 60 秒。"
+  },
+  {
+    "id": 42,
+    "school": "三公通用",
+    "category": "数学-时钟夹角",
+    "question": "3 点 30 分时，钟面上的时针和分针所夹的较小角是多少度？",
+    "answer": "75 度",
+    "explanation": "3点30分，分针指向6（180°），时针在3和4正中间（3.5×30° = 105°），夹角 = 180° - 105° = 75°。"
+  },
+  {
+    "id": 43,
+    "school": "上外附中",
+    "category": "数学-容斥原理",
+    "question": "四（1）班有 45 名学生，参加数学小组的有 28 人，参加英语小组的有 25 人，两个小组都没参加的有 5 人。请问两个小组都参加的有多少人？",
+    "answer": "13 人",
+    "explanation": "至少参加一个小组的有 45 - 5 = 40 人。两项都参加 = 28 + 25 - 40 = 13 人。"
+  },
+  {
+    "id": 44,
+    "school": "上实",
+    "category": "数学-抽屉原理",
+    "question": "一个袋子里混装着红、黄、蓝、绿四种颜色的袜子各 10 只。闭着眼睛摸，至少摸出多少只才能保证有 2 双（4只）颜色相同的袜子？不，先经典题：保证摸出 1 双同色袜子至少几只？",
+    "answer": "5 只（保证1双同色）",
+    "explanation": "最不利原则：4种颜色各摸1只共4只，第5只必与前面某只同色。"
+  },
+  {
+    "id": 45,
+    "school": "浦外",
+    "category": "数学-工程问题",
+    "question": "一项工程，甲单独做需要 10 天完成，乙单独做需要 15 天完成。两人合作几天可以完成这项工程？",
+    "answer": "6 天",
+    "explanation": "甲效率 1/10，乙效率 1/15，合作效率 = 1/10 + 1/15 = 1/6，所以需要 6 天。"
+  },
+  {
+    "id": 46,
+    "school": "上外附中",
+    "category": "数学-立体图形表面积",
+    "question": "把一个棱长 4 厘米的正方体木块表面全部涂上红漆，然后切成棱长 1 厘米的小正方体。请问只有一面涂漆的小正方体有多少个？",
+    "answer": "24 个",
+    "explanation": "每个面中间 (4-2)×(4-2) = 4 个，6 个面共 4 × 6 = 24 个。"
+  },
+  {
+    "id": 47,
+    "school": "上实",
+    "category": "数学-勾股/弦图启蒙",
+    "question": "四个完全相同的直角三角形（两条直角边分别是 3 和 4，斜边是 5）拼成一个大正方形，中间围成一个小正方形。请问中间小正方形的面积是多少？",
+    "answer": "1",
+    "explanation": "小正方形边长 = 4 - 3 = 1，面积 = 1 × 1 = 1（赵爽弦图经典模型）。"
+  },
+  {
+    "id": 48,
+    "school": "浦外",
+    "category": "数学-三角形等积变形",
+    "question": "在梯形 ABCD 中，两条对角线 AC 和 BD 相交于点 O，请问三角形 AOB 和三角形 DOC 的面积相等吗？",
+    "answer": "相等",
+    "explanation": "因为△ABC与△DBC同底等高面积相等，同时减去公共部分△OBC，剩下△AOB = △DOC（蝴蝶模型基础）。"
+  },
+  {
+    "id": 49,
+    "school": "三公通用",
+    "category": "数学-圆与扇形",
+    "question": "一个半径为 10 厘米的圆，把它的半径增加 2 厘米，面积增加了多少平方厘米？（π取3.14）",
+    "answer": "138.16 平方厘米",
+    "explanation": "大圆面积 - 小圆面积 = π(12² - 10²) = 3.14 × (144 - 100) = 3.14 × 44 = 138.16。"
+  },
+  {
+    "id": 50,
+    "school": "上外附中",
+    "category": "数学-最短路径",
+    "question": "一只蚂蚁在一个长方体纸盒的左下角顶点 A，要爬到对角线最远的右上角顶点 B（长4、宽3、高2），它沿表面爬行的最短距离平方是多少？",
+    "answer": "41（√41）",
+    "explanation": "展开长方体表面，三种展开矩形对角线平方分别为：(4+3)²+2²=53，(4+2)²+3²=45，(3+2)²+4²=41，最小为41！"
+  },
+  {
+    "id": 51,
+    "school": "上实",
+    "category": "数学-格点面积（皮克定理）",
+    "question": "在钉子板（相邻钉子横竖距离为1）上围出一个多边形，内部有 5 枚钉子，边界上有 8 枚钉子，它的面积是多少？",
+    "answer": "8",
+    "explanation": "皮克定理：面积 = 内部格点数 + 边界格点数÷2 - 1 = 5 + 8÷2 - 1 = 8。"
+  },
+  {
+    "id": 52,
+    "school": "浦外",
+    "category": "数学-正方体展开图",
+    "question": "正方体的 11 种展开图中，如果出现“田”字格或“凹”字格，能折叠成正方体吗？",
+    "answer": "不能",
+    "explanation": "展开图中出现“田”字、“凹”字或一行超过4个正方形都无法折成正方体。"
+  },
+  {
+    "id": 53,
+    "school": "三公通用",
+    "category": "数学-角度计算",
+    "question": "一个多边形的内角和是 720°，请问这是一个几边形？",
+    "answer": "六边形",
+    "explanation": "多边形内角和公式 = (n - 2) × 180° = 720°，解得 n - 2 = 4，n = 6。"
+  },
+  {
+    "id": 54,
+    "school": "上外附中",
+    "category": "数学-图形计数",
+    "question": "数一数，4×4 的国际象棋棋盘中（仅算前4行4列），一共包含多少个大小不同的正方形？",
+    "answer": "30 个",
+    "explanation": "1×1有16个，2×2有9个，3×3有4个，4×4有1个，共 16+9+4+1 = 30 个。"
+  },
+  {
+    "id": 55,
+    "school": "上实",
+    "category": "数学-圆柱与圆锥",
+    "question": "一个圆柱和一个圆锥等底等高，如果它们的体积之和是 48 立方厘米，那么圆锥的体积是多少？",
+    "answer": "12 立方厘米",
+    "explanation": "等底等高时，圆柱体积是圆锥体积的 3 倍，合计 4 份，圆锥占 1 份 = 48 ÷ 4 = 12。"
+  },
+  {
+    "id": 56,
+    "school": "上外附中",
+    "category": "英语-词义辨析",
+    "question": "选出不同类的一项：A. violin  B. piano  C. flute  D. tennis",
+    "answer": "D. tennis",
+    "explanation": "前三个都是乐器（小提琴、钢琴、长笛），tennis（网球）是体育运动。"
+  },
+  {
+    "id": 57,
+    "school": "上外附中",
+    "category": "英语-自然拼读与押韵",
+    "question": "Which word rhymes with 'blue'? A. book  B. shoe  C. door  D. floor",
+    "answer": "B. shoe",
+    "explanation": "blue /bluː/ 和 shoe /ʃuː/ 均押 /uː/ 韵。"
+  },
+  {
+    "id": 58,
+    "school": "浦外",
+    "category": "英语-语法与时态",
+    "question": "By the time we arrived at the cinema, the movie ______ for ten minutes. A. had begun  B. had been on  C. began  D. has been on",
+    "answer": "B. had been on",
+    "explanation": "过去完成时（到过去某时为止已完成），且“for ten minutes”必须搭配延续性动词状态 be on，不能用瞬间动词 begin。"
+  },
+  {
+    "id": 59,
+    "school": "上实",
+    "category": "英语-首字母填空",
+    "question": "Reading not only brings us knowledge, but also opens a w______ to the outside world.",
+    "answer": "window",
+    "explanation": "open a window to the world（打开通往世界的一扇窗）。"
+  },
+  {
+    "id": 60,
+    "school": "上外附中",
+    "category": "英语-谚语匹配",
+    "question": "“Actions speak louder than words.” 最恰当的中文翻译是？",
+    "answer": "事实胜于雄辩 / 行动胜过空谈",
+    "explanation": "上外附中高频考察英语习语与中文俗语的精准对译。"
+  },
+  {
+    "id": 61,
+    "school": "浦外",
+    "category": "英语-谚语匹配",
+    "question": "“Every cloud has a silver lining.” 表达了什么人生哲理？",
+    "answer": "黑暗中总有一线光明（困境中蕴含希望）",
+    "explanation": "silver lining 指乌云边缘的银边（曙光）。"
+  },
+  {
+    "id": 62,
+    "school": "上实",
+    "category": "英语-国学英译",
+    "question": "“温故而知新，可以为师矣。”对应下列哪句英文翻译？",
+    "answer": "Reviewing the old to understand the new makes one qualified to be a teacher.",
+    "explanation": "考察用英文理解并表达《论语》名句。"
+  },
+  {
+    "id": 63,
+    "school": "上外附中",
+    "category": "英语-单词阶梯",
+    "question": "每次只改一个字母，用 4 步把 COLD 变成 WARM。",
+    "answer": "COLD → CORD → WORD → WORM → WARM",
+    "explanation": "每一步都必须是真实存在的合法英文单词！"
+  },
+  {
+    "id": 64,
+    "school": "浦外",
+    "category": "英语-虚拟语气",
+    "question": "If I ______ a bird, I would fly freely across the blue ocean. A. am  B. was  C. were  D. will be",
+    "answer": "C. were",
+    "explanation": "与现在事实相反的虚拟语气，be 动词统一用 were。"
+  },
+  {
+    "id": 65,
+    "school": "上实",
+    "category": "英语-科普阅读词汇",
+    "question": "In photosynthesis, plants absorb carbon dioxide and release ______ into the air.",
+    "answer": "oxygen",
+    "explanation": "光合作用（photosynthesis）吸收二氧化碳，释放氧气（oxygen）。"
+  },
+  {
+    "id": 66,
+    "school": "上外附中",
+    "category": "英语-缩写常识",
+    "question": "UNESCO stands for the United Nations Educational, Scientific and ______ Organization.",
+    "answer": "Cultural",
+    "explanation": "联合国教科文组织（UNESCO）。"
+  },
+  {
+    "id": 67,
+    "school": "浦外",
+    "category": "英语-词根词缀",
+    "question": "前缀 'bio-' 表示“生命/生物”（如 biology），那么 'tele-' 表示什么意思？举两个例子。",
+    "answer": "遥远的（如 telephone 电话、telescope 望远镜、television 电视）",
+    "explanation": "掌握希腊拉丁词根词缀能成倍扩充词汇量。"
+  },
+  {
+    "id": 68,
+    "school": "上外附中",
+    "category": "英语-口语交际",
+    "question": "当外国友人夸赞你“Your English is amazing!”时，最地道得体的回答是？",
+    "answer": "Thank you! It's very kind of you to say so. I'm still learning.",
+    "explanation": "西方文化中收到赞美直接说 Thank you 表达感谢即可。"
+  },
+  {
+    "id": 69,
+    "school": "上实",
+    "category": "英语-逻辑完形",
+    "question": "Although the mountain path was steep and muddy, the young hikers didn't ______ and finally reached the top.",
+    "answer": "give up",
+    "explanation": "根据 Although（尽管）的转折逻辑，填入 give up（放弃）。"
+  },
+  {
+    "id": 70,
+    "school": "浦外",
+    "category": "英语-数字听力陷阱",
+    "question": "Audio says: 'The train leaves at a quarter to nine.' What time does it leave?",
+    "answer": "8:45",
+    "explanation": "a quarter to nine = 9点差15分 = 8:45；a quarter past nine = 9:15。"
+  },
+  {
+    "id": 71,
+    "school": "上外附中",
+    "category": "语文-古诗飞花令",
+    "question": "请写出两句含有“月”字的唐诗名句。",
+    "answer": "床前明月光，疑是地上霜。（李白）/ 海上生明月，天涯共此时。（张九龄）",
+    "explanation": "“飞花令”考察古诗词积累与快速检索能力。"
+  },
+  {
+    "id": 72,
+    "school": "上实",
+    "category": "语文-文学常识",
+    "question": "《红楼梦》原名《石头记》，那么《西游记》的作者吴承恩、《水浒传》的作者施耐庵，分别是什么朝代的人？",
+    "answer": "吴承恩（明代）、施耐庵（元末明初）",
+    "explanation": "四大名著的成书朝代与作者是必考文学常识。"
+  },
+  {
+    "id": 73,
+    "school": "浦外",
+    "category": "语文-病句修改",
+    "question": "修改病句：“通过这次参观科技馆，使我学到了很多物理知识。”",
+    "answer": "删去“通过”或删去“使”（缺少主语）",
+    "explanation": "“通过……使……”连用导致句子没有主语，是小学高年级最常考病句。"
+  },
+  {
+    "id": 74,
+    "school": "上外附中",
+    "category": "语文-对联格律",
+    "question": "“爆竹声中一岁除”作为上联，以下哪句最适合做下联（平仄相对、词性相同）？A. 春风送暖入屠苏  B. 桃花潭水深千尺",
+    "answer": "A. 春风送暖入屠苏",
+    "explanation": "王安石《元日》原诗对仗工整。"
+  },
+  {
+    "id": 75,
+    "school": "上实",
+    "category": "语文-修辞辨析",
+    "question": "“飞流直下三千尺，疑是银河落九天”运用了哪两种修辞手法？",
+    "answer": "夸张和比喻",
+    "explanation": "“三千尺”是夸张，“银河”是比喻。"
+  },
+  {
+    "id": 76,
+    "school": "浦外",
+    "category": "语文-成语典故",
+    "question": "成语“破釜沉舟”和“四面楚歌”都与历史上的哪位英雄人物有关？",
+    "answer": "项羽",
+    "explanation": "均出自秦末楚汉之争时期（巨鹿之战与垓下之围）。"
+  },
+  {
+    "id": 77,
+    "school": "上外附中",
+    "category": "综合-逻辑推理",
+    "question": "甲、乙、丙三人中只有一人做了好事。甲说：“不是我。”乙说：“是丙。”丙说：“乙在说谎。”已知三人中只有一人说了真话，谁做了好事？",
+    "answer": "甲",
+    "explanation": "乙和丙的话矛盾，必有一真一假！因此唯一的真话在乙丙之中，甲必说假话，所以是甲做的。"
+  },
+  {
+    "id": 78,
+    "school": "上实",
+    "category": "综合-天平称重",
+    "question": "有 9 个外表完全相同的金币，其中 1 个是较轻的假币。用无砝码的天平最少称几次就一定能找出这个假币？",
+    "answer": "2 次",
+    "explanation": "三分法：每边放3个（1次锁定在哪3个里），再每边放1个（2次锁定假币）。80个以内最多4次（3ⁿ规律）。"
+  },
+  {
+    "id": 79,
+    "school": "浦外",
+    "category": "综合-过河问题",
+    "question": "一个农夫要带一只狼、一只羊和一筐白菜过河，船很小一次只能带一样东西。农夫不在时狼吃羊、羊吃菜，最少要渡河几次（单程算1次）？",
+    "answer": "7 次",
+    "explanation": "1.带羊过；2.空回；3.带狼过；4.带羊回；5.带菜过；6.空回；7.带羊过。共7次。"
+  },
+  {
+    "id": 80,
+    "school": "上外附中",
+    "category": "综合-进制转换",
+    "question": "计算机世界使用“二进制”（只有0和1）。请问二进制数 1011 转换成十进制是多少？",
+    "answer": "11",
+    "explanation": "1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8 + 0 + 2 + 1 = 11。"
+  },
+  {
+    "id": 81,
+    "school": "上实",
+    "category": "综合-科创实验",
+    "question": "把一根吸管插入土豆，如果直接拿手指虚握着戳，吸管会弯折；但用大拇指死死堵住吸管顶端的开口再猛戳，吸管竟然能穿透生土豆！为什么？",
+    "answer": "堵住顶端后管内封闭了一段压缩空气，空气压强支撑了吸管壁不易弯折，同时细吸管端面压强极大",
+    "explanation": "上实科学探究高频经典实验！"
+  },
+  {
+    "id": 82,
+    "school": "浦外",
+    "category": "综合-天文历法",
+    "question": "2024 年是闰年（2月有29天），请问 2100 年是闰年还是平年？",
+    "answer": "平年",
+    "explanation": "百年不闰，四百年再闰！2100 能被 100 整除但不能被 400 整除，所以是平年。"
+  },
+  {
+    "id": 83,
+    "school": "三公通用",
+    "category": "综合-生活急救",
+    "question": "如果在户外遇到有人突然中暑晕倒，以下做法错误的是：A. 转移到阴凉通风处  B. 立即喂大量冰水  C. 解开衣领物理降温",
+    "answer": "B（昏迷时强行喂水容易呛入气管窒息，且冰水刺激胃肠）",
+    "explanation": "考察应急安全常识。"
+  },
+  {
+    "id": 84,
+    "school": "三公通用",
+    "category": "综合-数学巧算",
+    "question": "巧算：999 × 999 + 1999 = ?",
+    "answer": "1000000（一百万）",
+    "explanation": "999×999 + 999 + 1000 = 999×(999+1) + 1000 = 999000 + 1000 = 1000000（或完全平方 (999+1)²）。"
+  },
+  {
+    "id": 85,
+    "school": "三公通用",
+    "category": "综合-逻辑矩阵",
+    "question": "A, B, C, D 四个队进行足球单循环赛（每两队赛一场），一共要比赛多少场？",
+    "answer": "6 场",
+    "explanation": "4 × 3 ÷ 2 = 6 场。"
+  },
+  {
+    "id": 86,
+    "school": "上外附中",
+    "category": "数学-定义新运算",
+    "question": "如果 1! = 1, 2! = 1×2, 3! = 1×2×3, …, 那么 5! - 4! 等于多少？",
+    "answer": "96",
+    "explanation": "5! = 120, 4! = 24, 120 - 24 = 96。"
+  },
+  {
+    "id": 87,
+    "school": "上实",
+    "category": "数学-分数应用",
+    "question": "一桶油倒出它的 2/5 后，还剩下 18 千克，这桶油原来重多少千克？",
+    "answer": "30 千克",
+    "explanation": "剩下的 18 千克占原来的 1 - 2/5 = 3/5，原重 = 18 ÷ (3/5) = 30 千克。"
+  },
+  {
+    "id": 88,
+    "school": "浦外",
+    "category": "数学-比例问题",
+    "question": "甲乙两数的比是 3:5，甲数比乙数少 16，甲数和乙数各是多少？",
+    "answer": "甲 24，乙 40",
+    "explanation": "相差 5-3=2 份对应 16，每份为 8，所以甲=3×8=24，乙=5×8=40。"
+  },
+  {
+    "id": 89,
+    "school": "三公通用",
+    "category": "数学-排列组合",
+    "question": "用数字 0、1、2、3 可以组成多少个没有重复数字的三位数？",
+    "answer": "18 个",
+    "explanation": "百位不能为0有3种选法，十位有3种，个位有2种：3 × 3 × 2 = 18 个。"
+  },
+  {
+    "id": 90,
+    "school": "上外附中",
+    "category": "数学-染色与构造",
+    "question": "在一个 5×5 的方格表里，能否用 1×2 的多米诺骨牌不重叠、不遗漏地铺满整个方格表？",
+    "answer": "不能",
+    "explanation": "5×5=25 个方格是奇数，而每张 1×2 骨牌占 2 个方格（偶数），奇偶性矛盾！"
+  },
+  {
+    "id": 91,
+    "school": "上实",
+    "category": "数学-浓度问题",
+    "question": "把 20 克糖放入 80 克水中，完全溶解后，喝掉一半，剩下的糖水浓度是多少？",
+    "answer": "20%",
+    "explanation": "原浓度 = 20÷(20+80) = 20%。溶液是均一稳定的，喝掉一半浓度不变，仍然是 20%！"
+  },
+  {
+    "id": 92,
+    "school": "浦外",
+    "category": "数学-逻辑真假",
+    "question": "A、B、C、D 四人赛跑：A说“我不是第一”，B说“我是最后”，C说“我不是最后”，D说“我是第一”。已知只有一人说假话，谁是第一？",
+    "answer": "D（如果D是第一，则A真、C可能真、B说最后，均不矛盾；若D假话则A第一与A说不第一矛盾？不对，若只有一人假话，假设D说真话→D第一，B第四，A和C二三，四人均真话不对；若D说假话→D不是第一，假设A说假话→A第一且D不是第一，两人假话矛盾！假设C说假话→C最后，B说最后也假，矛盾！假设B说假话→B不是最后，D第一，A不是第一，C不是最后，那谁最后？只有A最后！此时只有B说假话，成立！）",
+    "explanation": "D 是第一（A第四，B和C二三名，只有B说了假话）"
+  },
+  {
+    "id": 93,
+    "school": "上外附中",
+    "category": "英语-易混词",
+    "question": "His father has been ______ for three years. A. died  B. dead  C. death  D. dying",
+    "answer": "B. dead",
+    "explanation": "has been + 形容词状态，die 是瞬间动词不能搭配 for three years，需用形容词 dead。"
+  },
+  {
+    "id": 94,
+    "school": "浦外",
+    "category": "英语-时态语态",
+    "question": "The 2026 Asian Games ______ in Nagoya, Japan. A. holds  B. will hold  C. will be held  D. was held",
+    "answer": "C. will be held（或根据语境一般将来被动语态）",
+    "explanation": "运动会“被举办”，用被动语态。"
+  },
+  {
+    "id": 95,
+    "school": "上实",
+    "category": "英语-阅读主旨",
+    "question": "When reading a long science passage in English, what is the best way to find the main idea quickly?",
+    "answer": "Read the title, the first paragraph, and the topic sentences of each paragraph.",
+    "explanation": "Skimming（略读）抓首段和每段首句是小托福及三公阅读核心技巧。"
+  },
+  {
+    "id": 96,
+    "school": "上外附中",
+    "category": "语文-节气诗词",
+    "question": "“清明时节雨纷纷”是清明，那么“露从今夜白，月是故乡明”写的是二十四节气中的哪一个？",
+    "answer": "白露",
+    "explanation": "出自杜甫《月夜忆舍弟》。"
+  },
+  {
+    "id": 97,
+    "school": "上实",
+    "category": "语文-四大名著",
+    "question": "《水浒传》中“倒拔垂杨柳”和“风雪山神庙”的主人公分别是谁？",
+    "answer": "鲁智深、林冲",
+    "explanation": "鲁智深（花和尚）与林冲（豹子头）。"
+  },
+  {
+    "id": 98,
+    "school": "浦外",
+    "category": "语文-字音字形",
+    "question": "下列词语中有错别字的是：A. 再接再厉  B. 走投无路  C. 迫不急待  D. 刻舟求剑",
+    "answer": "C（应为“迫不及待”）",
+    "explanation": "“及”是来得及的意思，不是急躁的急。"
+  },
+  {
+    "id": 99,
+    "school": "三公通用",
+    "category": "科学-生物分类",
+    "question": "蝙蝠会飞、鲸鱼生活在水里，它们分别是鸟类和鱼类吗？",
+    "answer": "都不是，它们都是哺乳动物（胎生、哺乳、恒温）",
+    "explanation": "生物分类看本质特征而不是看外表或生活环境。"
+  },
+  {
+    "id": 100,
+    "school": "三公通用",
+    "category": "科学-植物呼吸",
+    "question": "为什么卧室里晚上不宜摆放太多大型绿色植物？",
+    "answer": "夜晚没有阳光，植物不进行光合作用释放氧气，反而只进行呼吸作用消耗氧气并释放二氧化碳",
+    "explanation": "白天光合作用远大于呼吸作用。"
+  },
+  {
+    "id": 101,
+    "school": "上外附中",
+    "category": "综合-密码破译",
+    "question": "如果 A=1, B=2, C=3, …, Z=26，那么单词 MATH 的字母数字总和是多少？",
+    "answer": "42",
+    "explanation": "M(13) + A(1) + T(20) + H(8) = 42。"
+  },
+  {
+    "id": 102,
+    "school": "上实",
+    "category": "综合-图形旋转",
+    "question": "一个字母“p”在纸上，如果顺时针旋转 180 度，它看起来像哪个小写字母？",
+    "answer": "d",
+    "explanation": "旋转180°后头朝右上变左下？p是左竖右上圆，旋转180°变成右竖左下圆，也就是 q？不对！p左竖右上圆，转180°：左竖转到右，上圆转到下圆——右竖左下圆是 q？不对，d是右竖右下圆！检查：p(竖在左，圆在右上) → 旋转180° → 竖在右，圆在左下 → 那是 d！而左右翻折才是 q！"
+  },
+  {
+    "id": 103,
+    "school": "浦外",
+    "category": "综合-生活地理",
+    "question": "如果你面向北站立，你的左手边是西方，那么你的背后是东方还是南方？",
+    "answer": "南方",
+    "explanation": "上北下南，左西右东。"
+  },
+  {
+    "id": 104,
+    "school": "三公通用",
+    "category": "数学-高斯求和",
+    "question": "计算：2 + 4 + 6 + … + 100 = ?",
+    "answer": "2550",
+    "explanation": "共 50 个偶数，和 = (2 + 100) × 50 ÷ 2 = 102 × 25 = 2550。"
+  },
+  {
+    "id": 105,
+    "school": "三公通用",
+    "category": "数学-和倍进阶",
+    "question": "两数之和是 120，大数除以小数商 4 余 10，求这两个数。",
+    "answer": "小数 22，大数 98",
+    "explanation": "(120 - 10) ÷ (4 + 1) = 110 ÷ 5 = 22（小数）；大数 = 22×4 + 10 = 98。"
+  },
+  {
+    "id": 106,
+    "school": "上外附中",
+    "category": "数学-相遇与追及",
+    "question": "兄妹两人同时从家出发去学校，哥哥每分钟走 90 米，妹妹每分钟走 60 米。哥哥到校门时发现忘带课本立刻原路返回，在离校门 180 米处与妹妹相遇。家到学校有多远？",
+    "answer": "900 米",
+    "explanation": "相遇时哥哥比妹妹多走了 180×2 = 360 米。用时 = 360 ÷ (90-60) = 12 分钟。家到校 = (90+60)×12÷2 = 900 米！"
+  },
+  {
+    "id": 107,
+    "school": "上实",
+    "category": "数学-数字谜",
+    "question": "如果 AB × BA = 1728（A, B为不同数字），或者更经典：AB + BA = 132，且 A - B = 2，求两位数 AB。",
+    "answer": "75",
+    "explanation": "11(A+B)=132 → A+B=12，又 A-B=2，解得 A=7, B=5，即 75。"
+  },
+  {
+    "id": 108,
+    "school": "浦外",
+    "category": "数学-页码问题",
+    "question": "一本书共 100 页，给它编上页码 1, 2, 3, …, 100，数字“1”一共出现了多少次？",
+    "answer": "21 次",
+    "explanation": "个位出现10次(1,11,…,91)，十位出现10次(10..19)，百位出现1次(100)，共 21 次。"
+  },
+  {
+    "id": 109,
+    "school": "三公通用",
+    "category": "综合-时间计算",
+    "question": "一部电影下午 2:45 开始放映，片长 1 小时 50 分钟，电影什么时候结束？",
+    "answer": "下午 4:35",
+    "explanation": "2:45 + 1小时 = 3:45，再加 50 分钟 = 4:35。"
+  },
+  {
+    "id": 110,
+    "school": "三公通用",
+    "category": "综合-逻辑排序",
+    "question": "甲比乙大 3 岁，丙比甲小 5 岁，丁和乙一样大。请问四个人中年龄最小的是谁？",
+    "answer": "丙",
+    "explanation": "设乙=10，则丁=10，甲=13，丙=13-5=8，丙最小。"
+  },
+  {
+    "id": 111,
+    "school": "上外附中",
+    "category": "综合-空间视角",
+    "question": "一个标准骰子（相对两面点数之和为7），如果顶面是 1，正面是 2，右面是 3，那么底面和背面分别是几？",
+    "answer": "底面是 6，背面是 5",
+    "explanation": "1+6=7，2+5=7。"
+  },
+  {
+    "id": 112,
+    "school": "上实",
+    "category": "科学-杠杆平衡",
+    "question": "杠杆左边挂 2 个相同的钩码在距离支点 3 格的位置，右边在距离支点 2 格的位置应挂几个同样的钩码才能平衡？",
+    "answer": "3 个",
+    "explanation": "2 × 3 = 3 × 2 = 6。"
+  },
+  {
+    "id": 113,
+    "school": "浦外",
+    "category": "英语-反义词",
+    "question": "Write the antonyms (反义词) of: ancient, generous, temporary.",
+    "answer": "modern, selfish/mean, permanent",
+    "explanation": "ancient(古老)-modern(现代)，generous(慷慨)-selfish(自私)，temporary(暂时的)-permanent(永久的)。"
+  },
+  {
+    "id": 114,
+    "school": "上外附中",
+    "category": "语文-文化常识",
+    "question": "“岁寒三友”和“花中四君子”分别指哪些植物？",
+    "answer": "岁寒三友：松、竹、梅；花中四君子：梅、兰、竹、菊",
+    "explanation": "象征高洁坚韧的品格。"
+  },
+  {
+    "id": 115,
+    "school": "上实",
+    "category": "综合-数据分析",
+    "question": "小明前四次数学测验的平均分是 88 分，他想在第五次测验后把五次的平均分提高到 90 分，第五次至少要考多少分？",
+    "answer": "98 分",
+    "explanation": "五次总分需 90×5 = 450 分，前四次总分 88×4 = 352 分，第五次需 450 - 352 = 98 分。"
+  },
+  {
+    "id": 116,
+    "school": "浦外",
+    "category": "综合-图形周长",
+    "question": "把 3 个边长都是 4 厘米的小正方形拼成一个大长方形，这个大长方形的周长是多少厘米？",
+    "answer": "32 厘米",
+    "explanation": "拼成后长 12 厘米、宽 4 厘米，周长 = (12+4)×2 = 32 厘米（少了 4 条重叠边）。"
+  },
+  {
+    "id": 117,
+    "school": "三公通用",
+    "category": "综合-火柴棒",
+    "question": "用最少几根火柴棒可以拼出 4 个大小完全相同的等边三角形？",
+    "answer": "6 根（拼成立体正四面体！）",
+    "explanation": "平面思维容易卡住，立体思维瞬间突破！"
+  },
+  {
+    "id": 118,
+    "school": "上外附中",
+    "category": "综合-跨学科音乐",
+    "question": "国际标准音（中音 A / la）的振动频率是多少赫兹？",
+    "answer": "440 Hz",
+    "explanation": "物理声学与音乐的结合常识。"
+  },
+  {
+    "id": 119,
+    "school": "上实",
+    "category": "综合-信息素养",
+    "question": "在电脑键盘上，复制、粘贴、撤销、全选的常用快捷键（Windows）分别是什么？",
+    "answer": "Ctrl+C、Ctrl+V、Ctrl+Z、Ctrl+A",
+    "explanation": "信息科技基础操作常识。"
+  },
+  {
+    "id": 120,
+    "school": "浦外",
+    "category": "综合-环保常识",
+    "question": "2024 年巴黎奥运会采用了很多环保措施，其中奥运奖牌里镶嵌了一小块来自哪个巴黎著名地标的铁片？",
+    "answer": "埃菲尔铁塔（翻新时留下的原铁材）",
+    "explanation": "考察国际时事与文化融合。"
   }
 ]
