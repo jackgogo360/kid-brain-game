@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" rx="16" fill="#e0f2fe"/>
+  <circle cx="55" cy="50" r="24" fill="#facc15"/>
+  <text x="210" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0369a1">自然界水循环示意图</text>
+  <ellipse cx="140" cy="65" rx="35" ry="18" fill="#ffffff"/>
+  <ellipse cx="275" cy="60" rx="45" ry="20" fill="#94a3b8"/>
+  <path d="M165,65 L220,62" stroke="#0284c7" stroke-width="3" stroke-dasharray="5,4"/>
+  <text x="195" y="55" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#0369a1">水汽输送</text>
+  <path d="M265,85 L265,125 M280,85 L280,125" stroke="#3b82f6" stroke-width="3" stroke-dasharray="4,4"/>
+  <text x="315" y="110" font-family="sans-serif" font-size="11" fill="#1d4ed8">降水</text>
+  <polygon points="210,190 290,120 380,190" fill="#86efac"/>
+  <rect x="20" y="185" width="210" height="35" rx="6" fill="#0284c7"/>
+  <text x="125" y="207" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">海洋</text>
+  <path d="M100,175 L100,105" stroke="#f59e0b" stroke-width="3" stroke-dasharray="4,4"/>
+  <text x="72" y="140" font-family="sans-serif" font-size="11" fill="#d97706">蒸发</text>
+  <path d="M260,185 L200,188" stroke="#0ea5e9" stroke-width="4"/>
+  <text x="275" y="207" font-family="sans-serif" font-size="11" fill="#166534">地表径流汇入海洋</text>
+</svg>

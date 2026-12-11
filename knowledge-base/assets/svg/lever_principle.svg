@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" rx="16" fill="#f0f9ff"/>
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0369a1">杠杆原理（省力杠杆）</text>
+  <polygon points="140,175 160,135 180,175" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <text x="160" y="195" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#92400e">支点</text>
+  <line x1="70" y1="150" x2="330" y2="110" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <rect x="65" y="108" width="46" height="42" rx="6" fill="#64748b"/>
+  <text x="88" y="134" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">重物</text>
+  <path d="M320,75 L320,104" stroke="#ef4444" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="320" y="65" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#dc2626">省力向下压</text>
+</svg>
