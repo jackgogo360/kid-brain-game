@@ -120,16 +120,32 @@ export function App() {
   } = useAppStore();
 
   useEffect(() => {
-    Promise.all([
-      fetch('/data/auth_gate_questions.json').then((r) => r.json()),
-      fetch('/data/knowledge_cards.json').then((r) => r.json()),
-    ])
-      .then(([authData, cardsData]) => {
+    fetch('/data/auth_gate_questions.json')
+      .then((r) => r.json())
+      .then((authData) => {
         setAuthQuestions(authData);
-        setAllCards(cardsData);
         setLoading(false);
       })
       .catch(() => setLoading(false));
+
+    const subjects = [
+      'chinese',
+      'english',
+      'math',
+      'geography',
+      'physics',
+      'chemistry',
+      'comprehensive',
+    ];
+    Promise.all(
+      subjects.map((s) =>
+        fetch(`/data/subjects/${s}.json`)
+          .then((r) => r.json())
+          .catch(() => [])
+      )
+    ).then((arrays) => {
+      setAllCards(arrays.flat());
+    });
   }, []);
 
   // Eye-care countdown timer (15-20 min)
